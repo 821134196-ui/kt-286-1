@@ -1,0 +1,16 @@
+{
+  "name": "@risk-engine/engine",
+  "version": "1.0.0",
+  "main": "../../dist/packages/engine/src/index.js",
+  "types": "../../dist/packages/engine/src/index.d.ts",
+  "dependencies": {
+    "@risk-engine/common": "1.0.0",
+    "@risk-engine/dsl": "1.0.0",
+    "@risk-engine/list-service": "1.0.0",
+    "@risk-engine/metrics": "1.0.0",
+    "@risk-engine/scorecard": "1.0.0",
+    "@risk-engine/decision-flow": "1.0.0",
+    "@risk-engine/gray-replay": "1.0.0",
+    "@risk-engine/audit": "1.0.0"
+  }
+}

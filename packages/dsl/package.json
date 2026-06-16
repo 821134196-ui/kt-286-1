@@ -1,0 +1,9 @@
+{
+  "name": "@risk-engine/dsl",
+  "version": "1.0.0",
+  "main": "../../dist/packages/dsl/src/index.js",
+  "types": "../../dist/packages/dsl/src/index.d.ts",
+  "dependencies": {
+    "@risk-engine/common": "1.0.0"
+  }
+}

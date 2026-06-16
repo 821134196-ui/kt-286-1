@@ -1,0 +1,9 @@
+{
+  "extends": "../../tsconfig.json",
+  "compilerOptions": {
+    "outDir": "../../dist/packages/list-service",
+    "rootDir": "./"
+  },
+  "include": ["src/**/*"],
+  "references": [{ "path": "../common" }]
+}

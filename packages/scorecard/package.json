@@ -1,0 +1,9 @@
+{
+  "name": "@risk-engine/scorecard",
+  "version": "1.0.0",
+  "main": "../../dist/packages/scorecard/src/index.js",
+  "types": "../../dist/packages/scorecard/src/index.d.ts",
+  "dependencies": {
+    "@risk-engine/common": "1.0.0"
+  }
+}

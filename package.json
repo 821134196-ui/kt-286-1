@@ -1,0 +1,25 @@
+{
+  "name": "risk-engine",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Real-time risk control decision engine",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "build": "tsc -b",
+    "dev": "tsc -b --watch",
+    "start": "node dist/apps/api/src/index.js",
+    "test": "node --test dist/**/*.test.js"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "ts-node": "^10.9.2",
+    "tsconfig-paths": "^4.2.0",
+    "typescript": "^5.4.0"
+  },
+  "dependencies": {
+    "fastify": "^4.26.0"
+  }
+}

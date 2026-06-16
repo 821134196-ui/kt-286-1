@@ -1,0 +1,18 @@
+{
+  "extends": "../../tsconfig.json",
+  "compilerOptions": {
+    "outDir": "../../dist/packages/engine",
+    "rootDir": "./"
+  },
+  "include": ["src/**/*"],
+  "references": [
+    { "path": "../common" },
+    { "path": "../dsl" },
+    { "path": "../list-service" },
+    { "path": "../metrics" },
+    { "path": "../scorecard" },
+    { "path": "../decision-flow" },
+    { "path": "../gray-replay" },
+    { "path": "../audit" }
+  ]
+}

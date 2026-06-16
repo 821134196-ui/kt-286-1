@@ -1,0 +1,47 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "commonjs",
+    "lib": ["ES2022"],
+    "outDir": "./dist",
+    "rootDir": "./",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "declaration": true,
+    "declarationMap": true,
+    "sourceMap": true,
+    "composite": true,
+    "resolveJsonModule": true,
+    "baseUrl": ".",
+    "paths": {
+      "@risk-engine/common": ["packages/common/src/index.ts"],
+      "@risk-engine/dsl": ["packages/dsl/src/index.ts"],
+      "@risk-engine/list-service": ["packages/list-service/src/index.ts"],
+      "@risk-engine/metrics": ["packages/metrics/src/index.ts"],
+      "@risk-engine/scorecard": ["packages/scorecard/src/index.ts"],
+      "@risk-engine/decision-flow": ["packages/decision-flow/src/index.ts"],
+      "@risk-engine/gray-replay": ["packages/gray-replay/src/index.ts"],
+      "@risk-engine/audit": ["packages/audit/src/index.ts"],
+      "@risk-engine/engine": ["packages/engine/src/index.ts"]
+    }
+  },
+  "include": [
+    "packages/**/src/**/*",
+    "apps/**/src/**/*",
+    "examples/**/*"
+  ],
+  "references": [
+    { "path": "packages/common" },
+    { "path": "packages/dsl" },
+    { "path": "packages/list-service" },
+    { "path": "packages/metrics" },
+    { "path": "packages/scorecard" },
+    { "path": "packages/decision-flow" },
+    { "path": "packages/gray-replay" },
+    { "path": "packages/audit" },
+    { "path": "packages/engine" },
+    { "path": "apps/api" }
+  ]
+}

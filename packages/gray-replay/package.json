@@ -1,0 +1,11 @@
+{
+  "name": "@risk-engine/gray-replay",
+  "version": "1.0.0",
+  "main": "../../dist/packages/gray-replay/src/index.js",
+  "types": "../../dist/packages/gray-replay/src/index.d.ts",
+  "dependencies": {
+    "@risk-engine/common": "1.0.0",
+    "@risk-engine/decision-flow": "1.0.0",
+    "@risk-engine/dsl": "1.0.0"
+  }
+}

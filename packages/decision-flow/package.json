@@ -1,0 +1,11 @@
+{
+  "name": "@risk-engine/decision-flow",
+  "version": "1.0.0",
+  "main": "../../dist/packages/decision-flow/src/index.js",
+  "types": "../../dist/packages/decision-flow/src/index.d.ts",
+  "dependencies": {
+    "@risk-engine/common": "1.0.0",
+    "@risk-engine/dsl": "1.0.0",
+    "@risk-engine/scorecard": "1.0.0"
+  }
+}

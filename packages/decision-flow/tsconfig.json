@@ -1,0 +1,13 @@
+{
+  "extends": "../../tsconfig.json",
+  "compilerOptions": {
+    "outDir": "../../dist/packages/decision-flow",
+    "rootDir": "./"
+  },
+  "include": ["src/**/*"],
+  "references": [
+    { "path": "../common" },
+    { "path": "../dsl" },
+    { "path": "../scorecard" }
+  ]
+}

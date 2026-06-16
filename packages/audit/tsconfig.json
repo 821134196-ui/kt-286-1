@@ -1,0 +1,9 @@
+{
+  "extends": "../../tsconfig.json",
+  "compilerOptions": {
+    "outDir": "../../dist/packages/audit",
+    "rootDir": "./"
+  },
+  "include": ["src/**/*"],
+  "references": [{ "path": "../common" }]
+}

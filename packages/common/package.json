@@ -1,0 +1,6 @@
+{
+  "name": "@risk-engine/common",
+  "version": "1.0.0",
+  "main": "../../dist/packages/common/src/index.js",
+  "types": "../../dist/packages/common/src/index.d.ts"
+}

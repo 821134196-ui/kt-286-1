@@ -1,0 +1,9 @@
+{
+  "name": "@risk-engine/audit",
+  "version": "1.0.0",
+  "main": "../../dist/packages/audit/src/index.js",
+  "types": "../../dist/packages/audit/src/index.d.ts",
+  "dependencies": {
+    "@risk-engine/common": "1.0.0"
+  }
+}
